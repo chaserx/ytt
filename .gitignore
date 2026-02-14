@@ -1,0 +1,25 @@
+# default transcription filename
+transcription.txt
+
+# all txt files
+*.txt
+
+# audio files
+*.mp3
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# editors
+.vscode/
+.idea/
+
+# macos
+.DS_Store

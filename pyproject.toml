@@ -1,0 +1,10 @@
+[project]
+name = "ytt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["openai-whisper>=20250625", "yt-dlp>=2026.2.4"]
+
+[dependency-groups]
+dev = ["ruff>=0.15.1", "ty>=0.0.17"]
